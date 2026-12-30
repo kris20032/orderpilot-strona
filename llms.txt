@@ -1,0 +1,155 @@
+# OrderPilot
+
+> OrderPilot is a free calculator for food delivery couriers in Europe. No account, no ads.
+
+OrderPilot reads the offer on your screen and puts the same bar above it: rate, colour and minutes. After you install it, it walks you through a few phone settings. The app is for Android only; the calculator on this website works in any browser, also on an iPhone.
+
+- App: https://play.google.com/store/apps/details?id=com.orderpilot.app
+- Pay per hour = amount × 60 ÷ minutes. Pay per km = amount ÷ kilometres. Both count the whole trip, including the way to the restaurant.
+- Uber Eats, Wolt, Glovo and Bolt Food are names of their respective owners. OrderPilot is not affiliated with them.
+
+## Polski
+
+OrderPilot to darmowa aplikacja dla kurierów i dostawców jedzenia. Bez konta i bez reklam.
+
+- [Kalkulator kuriera: ile zł za godzinę i za km](https://orderpilot.com.pl/): Wpisz kwotę, kilometry i minuty z oferty Uber Eats, Wolt albo Glovo. Zobaczysz zł/h, zł/km i ile czasu możesz dać na dostawę.
+- [Jak zarabiać więcej na Glovo, Wolt i Uber Eats?](https://orderpilot.com.pl/jak-zarabiac-wiecej-kurier/): Które zlecenia odrzucać i czy grozi za to kara, kiedy jeździć, jak łączyć aplikacje i ile czekać w lokalu. Z rachunkami i źródłami.
+- [Ile zarabia kurier Glovo, Wolt i Uber Eats?](https://orderpilot.com.pl/ile-zarabia-kurier/): Kurier Glovo zarabia średnio 31-44 zł brutto za godzinę, kurier Wolta 37-53 zł, zależnie od województwa. Ile to miesięcznie i co z tego odchodzi.
+- [Ile płaci Glovo, Wolt i Uber Eats za zamówienie, kilometr i czekanie?](https://orderpilot.com.pl/ile-placi-glovo-wolt-uber-eats/): Średnio 17-22 zł za zamówienie w Glovo i 13-21 zł w Wolcie. Stawki za kilometr platformy nie podają. Policz, od ilu złotych brać ofertę.
+- [Czy opłaca się jeździć w Glovo samochodem?](https://orderpilot.com.pl/czy-oplaca-sie-glovo-samochodem/): Benzyna to ok. 35 gr za kilometr, z serwisem i oponami więcej. Zobacz, ile zostaje z oferty za 24 zł po paliwie i pustym powrocie.
+- [Jaka aplikacja liczy kurierowi zł za godzinę i za kilometr?](https://orderpilot.com.pl/aplikacje-dla-kurierow/): Porównanie aplikacji, które czytają ofertę Glovo, Wolt i Uber Eats i liczą stawkę: co robią, ile kosztują i jakie mają wady, także nasza.
+- [Dla flot](https://orderpilot.com.pl/dla-flot/): Kalkulator oferty na Twoją stronę, wiadomość dla nowego kuriera oraz plakat i naklejka z kodem QR. Za darmo, bez konta i bez pytania o zgodę.
+
+## English
+
+OrderPilot is a free calculator for food delivery couriers in Europe. No account, no ads.
+
+- [Delivery offer calculator: pay per hour and km](https://orderpilot.com.pl/en/): Type the amount, distance and time from a Wolt, Glovo or Uber Eats offer. See your pay per hour, per km and how long the delivery can take.
+- [Courier pay in Poland: Glovo and Wolt per hour](https://orderpilot.com.pl/en/poland/): Glovo couriers in Poland average 31-44 PLN gross an hour, Wolt couriers 37-53 PLN, by region. What comes off, and a free calculator.
+- [Wolt courier pay in Finland: €20.50 an hour or €4.50?](https://orderpilot.com.pl/en/finland/): Wolt says €20.50 per hour of delivering. A diary published by the PAM union came to about €4.50 after costs. Why both exist, with a calculator.
+- [Courier pay in Czechia: Wolt and foodora, Kč per hour](https://orderpilot.com.pl/en/czechia/): Wolt says 300 Kč per hour of delivering, strike organisers said 250-300 Kč before costs. What one driver kept, and a free calculator.
+- [Courier pay in Romania: Glovo and Wolt, lei per hour](https://orderpilot.com.pl/en/romania/): Estimates say 18-35 lei per active hour on Glovo, before the fleet’s cut, tax and fuel. Who made them, what they leave out, and a calculator.
+- [How to earn more on Uber Eats, Wolt and Glovo](https://orderpilot.com.pl/en/how-to-earn-more-as-a-delivery-courier/): Which orders to turn down and what it costs you, when to ride, how to run several apps and how long to wait. With the sums done and sources listed.
+- [Which delivery offers should you accept?](https://orderpilot.com.pl/en/which-delivery-offers-to-accept/): Take an offer if it covers your minutes and your kilometres. Tables by trip length and country, with a free calculator for your own numbers.
+- [How much does Wolt pay per delivery?](https://orderpilot.com.pl/en/how-much-does-wolt-pay-per-delivery/): Wolt sets a price for each delivery and doesn’t publish a rate per km. See what it says about pay in 13 countries, and what couriers report.
+- [For fleets](https://orderpilot.com.pl/en/for-fleets/): An offer calculator for your site, a message for new couriers, and a poster and sticker with a QR code. Free, no account, no need to ask us.
+
+## Українська
+
+OrderPilot - безкоштовний калькулятор для кур’єрів, без акаунта й без реклами.
+
+- [Калькулятор кур’єра: грн за годину і за км](https://orderpilot.com.pl/uk/): Впишіть суму, кілометри та хвилини з пропозиції Glovo. Побачите грн за годину, грн за км і скільки часу варто витратити.
+- [Скільки заробляє кур’єр у Польщі: Glovo і Wolt, zł за годину](https://orderpilot.com.pl/uk/polshcha/): Glovo в середньому 31-44 zł, Wolt 37-53 zł брутто за годину, залежно від воєводства. Що з цього відраховують і чи варто брати замовлення.
+- [Як заробляти більше кур’єром у Польщі?](https://orderpilot.com.pl/uk/yak-zaroblyaty-bilshe-kuryerom/): Які замовлення відхиляти і чи є за це покарання, коли виїжджати, як поєднувати застосунки і скільки чекати в ресторані. З розрахунками і джерелами.
+
+## Română
+
+OrderPilot e un calculator gratuit pentru curieri și livratori, fără cont și fără reclame.
+
+- [Calculator câștig curier: lei pe oră și pe km](https://orderpilot.com.pl/ro/): Scrie suma, minutele și kilometrii din oferta Glovo sau Wolt. Vezi câți lei ies pe oră, pe km și cât timp merită livrarea.
+- [Cum câștigi mai mult ca livrator Glovo și Wolt?](https://orderpilot.com.pl/ro/cum-castigi-mai-mult-curier/): Ce comenzi refuzi și ce riști, la ce ore ieși, cum folosești mai multe aplicații și cât aștepți la restaurant. Cu calcule și surse.
+- [Cât câștigă un curier Glovo sau Wolt în România?](https://orderpilot.com.pl/ro/cat-castiga-un-curier/): La Glovo se estimează 18-35 lei pe ora activă, înainte de comision, taxe și benzină. Ce salariu iese pe lună și cum îți calculezi ora.
+- [Pentru flote](https://orderpilot.com.pl/ro/pentru-flote/): Calculator de ofertă pentru site-ul vostru, mesaj pentru curierul nou, afiș și autocolant cu cod QR. Gratuit, fără cont și fără să ne cereți voie.
+
+## Čeština
+
+OrderPilot je bezplatná kalkulačka pro kurýry, bez účtu a bez reklam.
+
+- [Kalkulačka pro kurýry: Kč za hodinu a za km](https://orderpilot.com.pl/cs/): Zadejte částku, kilometry a minuty z nabídky Wolt. Uvidíte Kč za hodinu, Kč za km a kolik času se vyplatí doručení dát.
+- [Kolik vydělá kurýr Woltu nebo foodory?](https://orderpilot.com.pl/cs/kolik-vydela-kuryr/): Výdělek kurýra je asi 250-300 Kč za hodinu před náklady. Co uvádí Wolt a foodora, co říkají kurýři a kolik zbude po autě a odvodech.
+- [Pro flotily](https://orderpilot.com.pl/cs/pro-flotily/): Kalkulačka nabídky na váš web, zpráva pro nového kurýra, plakát a samolepka s QR kódem. Zdarma, bez účtu a nemusíte se nás ptát.
+
+## Slovenčina
+
+OrderPilot je bezplatná kalkulačka pre kuriérov, bez účtu a bez reklám.
+
+- [Kalkulačka pre kuriérov: € za hodinu a za km](https://orderpilot.com.pl/sk/): Zadaj sumu a kilometre z ponuky Wolt. Uvidíš € za km, € za hodinu a do koľkých minút sa ti doručenie oplatí.
+- [Koľko zarobí kuriér na Slovensku?](https://orderpilot.com.pl/sk/kolko-zarobi-kurier/): Štrajkujúci kuriéri vyrátali na príklade 13,30 € za hodinu pred nákladmi a asi 5 € po aute a odvodoch. Čo hovorí Wolt a od akej sumy sa ponuka oplatí.
+- [Pre flotily](https://orderpilot.com.pl/sk/pre-flotily/): Kalkulačka ponuky na váš web, správa pre nového kuriéra, plagát a nálepka s QR kódom. Zadarmo, bez účtu a nemusíte sa nás pýtať.
+
+## Slovenščina
+
+OrderPilot je brezplačen kalkulator za dostavljalce in kurirje, brez računa in brez oglasov.
+
+- [Kalkulator za dostavljavce: € na km in na uro](https://orderpilot.com.pl/sl/): Wolt v Sloveniji ne pokaže časa poti. Vpiši znesek in kilometre ter poglej, koliko pride na kilometer in do koliko minut se dostava splača.
+- [Koliko zasluži dostavljavec hrane v Sloveniji?](https://orderpilot.com.pl/sl/koliko-zasluzi-dostavljavec/): Wolt navaja 10-12 € na uro, stavkajoči dostavljavci 6-10 € bruto. Zakaj se številki razlikujeta, koliko vzame avto in katera ponudba se splača.
+
+## Suomi
+
+OrderPilot on ilmainen laskuri läheteille, ilman tiliä ja mainoksia.
+
+- [Keikkalaskuri läheteille: € tunnilta ja km:ltä](https://orderpilot.com.pl/fi/): Kirjoita Wolt-keikan summa, matka ja aika. Näet, paljonko jää tunnilta ja kilometriltä ja montako minuuttia keikkaan kannattaa käyttää.
+- [Paljonko ruokalähetti tienaa Suomessa?](https://orderpilot.com.pl/fi/paljonko-lahetti-tienaa/): Wolt laskee 20,50 € kuljetustunnilta. Liiton selvityksessä kolmelle lähetille jäi 3,93-6,65 € kulujen jälkeen. Mistä ero tulee ja mitä uutta 1.1.2027 alkaen.
+
+## Magyar
+
+Az OrderPilot ingyenes kalkulátor futároknak, fiók és reklám nélkül.
+
+- [Futár kalkulátor: Ft óránként és km-enként](https://orderpilot.com.pl/hu/): Írd be a Wolt vagy foodora ajánlat összegét, a kilométert és a percet. Látod az óradíjat, a kilométerdíjat, és hogy mennyi időt ér meg.
+- [Mennyit keres egy Wolt futár?](https://orderpilot.com.pl/hu/wolt-futar-fizetes/): Egy Wolt futár órabére a sajtó szerint bruttó 2000-5000 Ft, járműtől függően. Foodora (foodpanda) számok, költségek és kalkulátor.
+- [Flottáknak](https://orderpilot.com.pl/hu/flottaknak/): Ajánlatkalkulátor a honlapjukra, üzenet az új futárnak, plakát és matrica QR-kóddal. Ingyen, regisztráció és külön engedély nélkül.
+
+## Italiano
+
+OrderPilot è un calcolatore gratuito per rider, senza account e senza pubblicità.
+
+- [Calcolatore rider: euro all'ora e al km](https://orderpilot.com.pl/it/): Scrivi importo e chilometri dell'offerta Glovo o Deliveroo. Vedi quanto fai al chilometro ed entro quanti minuti la consegna conviene.
+- [Quanto guadagna un rider?](https://orderpilot.com.pl/it/quanto-guadagna-un-rider/): Più della metà dei rider intervistati dalla Cgil prende 2-4 € lordi a consegna. I minimi di Glovo e Deliveroo, le spese e il conto all'ora.
+
+## Português
+
+O OrderPilot é uma calculadora grátis para estafetas, sem conta e sem publicidade.
+
+- [Calculadora de estafeta: € por hora e por km](https://orderpilot.com.pl/pt/): Escreva o valor e os quilómetros da oferta da Glovo ou da Uber Eats. Veja quanto dá por hora e em quantos minutos a entrega compensa.
+- [Quanto ganha um estafeta?](https://orderpilot.com.pl/pt/quanto-ganha-um-estafeta/): Os casos publicados apontam para cerca de 3 € por entrega e 4 a 7 € por hora. Um dia na Glovo com as contas feitas, combustível e calculadora.
+
+## Lietuvių
+
+OrderPilot yra nemokama skaičiuoklė kurjeriams, be paskyros ir be reklamų.
+
+- [Kurjerio skaičiuoklė: € per valandą ir už km](https://orderpilot.com.pl/lt/): Įrašykite Wolt ar kito pasiūlymo sumą, kilometrus ir minutes. Matysite, kiek išeina per valandą, už kilometrą ir per kiek minučių reikia spėti.
+- [Kiek uždirba kurjeris?](https://orderpilot.com.pl/lt/kiek-uzdirba-kurjeris/): „Wolt“ skelbia daugiau nei 12 € per valandą, patys kurjeriai mini nuo 5 iki 15 €. Kiek lieka atėmus degalus ir kada užsakymas apsimoka.
+- [Autoparkams](https://orderpilot.com.pl/lt/autoparkams/): Pasiūlymo skaičiuoklė jūsų svetainei, žinutė naujam kurjeriui, plakatas ir lipdukas su QR kodu. Nemokamai, be paskyros ir be atskiro leidimo.
+
+## Latviešu
+
+OrderPilot ir bezmaksas kalkulators kurjeriem, bez konta un bez reklāmām.
+
+- [Kurjera kalkulators: € stundā un par km](https://orderpilot.com.pl/lv/): Ieraksti Wolt vai cita piedāvājuma summu, minūtes un kilometrus. Redzēsi, cik sanāk stundā, cik par kilometru un cik minūtēs jāiekļaujas.
+- [Cik pelna kurjers?](https://orderpilot.com.pl/lv/cik-pelna-kurjers/): Žurnālistu eksperimentā 6,10 € stundā, Wolt min gandrīz 12 €, abi pirms izdevumiem. Cik paliek uz rokas, piegādes maksas formula un kalkulators.
+
+## Eesti
+
+OrderPilot on tasuta kalkulaator kulleritele, ilma konto ja reklaamita.
+
+- [Kulleri kalkulaator: € tunnis ja kilomeetri eest](https://orderpilot.com.pl/et/): Kirjuta Wolti või muu pakkumise summa, minutid ja kilomeetrid. Näed, kui palju tuleb tunnis ja kilomeetri eest ning mitme minutiga pead jõudma.
+- [Kui palju teenib kuller?](https://orderpilot.com.pl/et/kui-palju-teenib-kuller/): Wolt räägib ligi 17 eurost tunnis, aga ainult tarnete aja kohta. Vaata, mis jääb alles koos ootamisega ja mis summast alates tellimus tasub.
+
+## Hrvatski
+
+OrderPilot je besplatan kalkulator za dostavljače, bez korisničkog računa i bez oglasa.
+
+- [Kalkulator za dostavljače: € po satu i po km](https://orderpilot.com.pl/hr/): Upiši iznos, kilometre i minute s ponude na Woltu ili Glovu. Vidiš koliko je to po satu i po kilometru i do koliko se minuta dostava isplati.
+- [Koliko zarađuje dostavljač na Woltu i Glovu?](https://orderpilot.com.pl/hr/koliko-zaraduje-dostavljac/): Jedan mjesec na Woltu u Osijeku: 11,62 € bruto na sat i 3,67 € po dostavi. Što kažu agregatori, što dostavljači i koliko ode na auto.
+- [Za agregatore i flote](https://orderpilot.com.pl/hr/za-flote/): Kalkulator ponude za vašu stranicu, poruka za novog dostavljača, plakat i naljepnica s QR kodom. Besplatno, bez računa i bez traženja dopuštenja.
+
+## Ελληνικά
+
+Το OrderPilot είναι δωρεάν εργαλείο υπολογισμού για διανομείς, χωρίς λογαριασμό και χωρίς διαφημίσεις.
+
+- [Υπολογιστής για διανομείς: € ανά ώρα και χλμ.](https://orderpilot.com.pl/el/): Γράψε ποσό, χιλιόμετρα και λεπτά από την προσφορά της Wolt ή της efood. Βλέπεις πόσα βγαίνουν την ώρα και το χιλιόμετρο και ως πόσα λεπτά αξίζει.
+- [Πόσα βγάζει ένας διανομέας της Wolt;](https://orderpilot.com.pl/el/posa-vgazei-enas-dianomeas/): Η συμφωνία των 9,30 € την ώρα στη Θεσσαλονίκη, το ελάχιστο ανά παραγγελία, οι κρατήσεις στόλου και τι ισχύει στην Κύπρο. Με πηγές και υπολογιστή.
+
+## Srpski
+
+OrderPilot je besplatan kalkulator za dostavljače, bez naloga i bez reklama.
+
+- [Kalkulator za dostavljače: dinara na sat i po km](https://orderpilot.com.pl/sr/): Upiši iznos, kilometre i minute iz ponude na Woltu ili Glovu. Vidiš koliko je to dinara na sat i po kilometru i do koliko minuta se isplati.
+- [Koliko zarađuje dostavljač na Woltu i Glovu?](https://orderpilot.com.pl/sr/koliko-zaradjuje-dostavljac/): Kurir Wolta u Novom Sadu kaže da je osnovna naknada 145 dinara. Koliko izlazi na sat, šta uzmu gorivo i agencija i od kog iznosa da uzmeš dostavu.
+
+## Български
+
+OrderPilot е безплатен калкулатор за доставчици и куриери, без регистрация и без реклами.
+
+- [Калкулатор за куриери: € на час и на км](https://orderpilot.com.pl/bg/): Въведете сумата, километрите и минутите от офертата в Glovo или Wolt. Виждате колко излиза на час и на километър и до колко минути си струва.
+- [Колко изкарва доставчик в Glovo и Wolt?](https://orderpilot.com.pl/bg/kolko-pecheli-dostavchik/): Доставчик на Glovo: около 1,53 € на поръчка плюс 0,15 € на километър, по изследване от 2024 г. Колко излиза на час и какво да питате фирмата.
